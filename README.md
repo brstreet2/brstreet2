@@ -21,20 +21,20 @@
 
 ```text
 🌞 Morning                749 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.68 % 
-🌆 Daytime                2781 commits        █████████░░░░░░░░░░░░░░░░   35.94 % 
-🌃 Evening                4086 commits        █████████████░░░░░░░░░░░░   52.80 % 
-🌙 Night                  122 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.58 % 
+🌆 Daytime                2781 commits        █████████░░░░░░░░░░░░░░░░   35.93 % 
+🌃 Evening                4086 commits        █████████████░░░░░░░░░░░░   52.78 % 
+🌙 Night                  125 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.61 % 
 ```
 📅 **I'm Most Productive on Saturday** 
 
 ```text
 Monday                   137 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.77 % 
-Tuesday                  1114 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.40 % 
+Tuesday                  1114 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.39 % 
 Wednesday                443 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.72 % 
-Thursday                 1586 commits        █████░░░░░░░░░░░░░░░░░░░░   20.50 % 
-Friday                   1533 commits        █████░░░░░░░░░░░░░░░░░░░░   19.81 % 
-Saturday                 1687 commits        █████░░░░░░░░░░░░░░░░░░░░   21.80 % 
-Sunday                   1238 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.00 % 
+Thursday                 1586 commits        █████░░░░░░░░░░░░░░░░░░░░   20.49 % 
+Friday                   1536 commits        █████░░░░░░░░░░░░░░░░░░░░   19.84 % 
+Saturday                 1687 commits        █████░░░░░░░░░░░░░░░░░░░░   21.79 % 
+Sunday                   1238 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.99 % 
 ```
 
 
@@ -44,48 +44,48 @@ Sunday                   1238 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Markdown                 9 hrs 59 mins       ███████████░░░░░░░░░░░░░░   42.80 % 
-PHP                      6 hrs 26 mins       ███████░░░░░░░░░░░░░░░░░░   27.61 % 
-HTML                     3 hrs 11 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.65 % 
-YAML                     41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.93 % 
-Other                    36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.61 % 
+Markdown                 11 hrs 49 mins      ████████████░░░░░░░░░░░░░   47.94 % 
+PHP                      6 hrs 39 mins       ███████░░░░░░░░░░░░░░░░░░   27.04 % 
+HTML                     1 hr 47 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.29 % 
+Bash                     1 hr 23 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.68 % 
+Other                    44 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.02 % 
 
 🔥 Editors: 
-Claude Code              23 hrs 17 mins      █████████████████████████   99.76 % 
-VS Code                  3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.24 % 
+Claude Code              24 hrs 20 mins      █████████████████████████   98.77 % 
+VS Code                  18 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.23 % 
 
 🐱‍💻 Projects: 
-api.propelyourbusiness.co14 hrs 3 mins       ███████████████░░░░░░░░░░   60.24 % 
-khs-backend              6 hrs 25 mins       ███████░░░░░░░░░░░░░░░░░░   27.50 % 
-wordpress-site-modules   1 hr 23 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.93 % 
-juicebox-cli             36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.61 % 
-www                      23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.68 % 
+api.propelyourbusiness.co16 hrs 3 mins       ████████████████░░░░░░░░░   65.13 % 
+khs-backend              5 hrs 29 mins       ██████░░░░░░░░░░░░░░░░░░░   22.30 % 
+wordpress-site-modules   1 hr 23 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.62 % 
+juicebox-cli             36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.47 % 
+www                      22 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.49 % 
 
 💻 Operating System: 
-Mac                      23 hrs 20 mins      █████████████████████████   100.00 % 
+Mac                      24 hrs 39 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 23 hrs 19 mins (99.9%)
+⏱ AI Coding Time: 24 hrs 29 mins (99.36%)
 
-✍️ 11,946 lines written by AI, 1 lines written by hand (99.99% AI-written)
+✍️ 12,667 lines written by AI, 2 lines written by hand (99.98% AI-written)
 
-🔤 11,729,494 Input Tokens, 2,852,837 Output Tokens
+🔤 11,389,964 Input Tokens, 3,131,270 Output Tokens
 
-💵 $293.80 Estimated AI Cost This Week
+💵 $319.79 Estimated AI Cost This Week
 
-🧠 29 AI Sessions, 261 AI Prompts
+🧠 31 AI Sessions, 270 AI Prompts
 
-Opus                     12,592 lines        █████████████████████████   100.00 % 
+Opus                     13,120 lines        █████████████████████████   100.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.99% of written lines came from AI
-📚 Verbose Prompter — average 1,653 characters per prompt
+🤖 AI-Driven — 99.98% of written lines came from AI
+📚 Verbose Prompter — average 1,670 characters per prompt
 🔁 Iterative Prompter — average 9 prompts per session
-🚀 High AI Trust — 0.01% of changed lines were hand-edited
+🚀 High AI Trust — 0.02% of changed lines were hand-edited
 ```
 
 **I Mostly Code in PHP** 
