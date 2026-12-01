@@ -22,8 +22,8 @@
 ```text
 🌞 Morning                749 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.66 % 
 🌆 Daytime                2781 commits        █████████░░░░░░░░░░░░░░░░   35.87 % 
-🌃 Evening                4086 commits        █████████████░░░░░░░░░░░░   52.71 % 
-🌙 Night                  136 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.75 % 
+🌃 Evening                4086 commits        █████████████░░░░░░░░░░░░   52.70 % 
+🌙 Night                  137 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.77 % 
 ```
 📅 **I'm Most Productive on Saturday** 
 
@@ -32,7 +32,7 @@ Monday                   137 commits         ░░░░░░░░░░░�
 Tuesday                  1114 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.37 % 
 Wednesday                443 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.71 % 
 Thursday                 1586 commits        █████░░░░░░░░░░░░░░░░░░░░   20.46 % 
-Friday                   1547 commits        █████░░░░░░░░░░░░░░░░░░░░   19.96 % 
+Friday                   1548 commits        █████░░░░░░░░░░░░░░░░░░░░   19.97 % 
 Saturday                 1687 commits        █████░░░░░░░░░░░░░░░░░░░░   21.76 % 
 Sunday                   1238 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.97 % 
 ```
@@ -44,48 +44,48 @@ Sunday                   1238 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Markdown                 7 hrs 43 mins       ███████████░░░░░░░░░░░░░░   43.70 % 
-PHP                      3 hrs 43 mins       █████░░░░░░░░░░░░░░░░░░░░   21.05 % 
-Python                   2 hrs 4 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.76 % 
-Bash                     57 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.40 % 
-HTML                     52 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.95 % 
+Markdown                 7 hrs 22 mins       ████████████░░░░░░░░░░░░░   46.57 % 
+PHP                      3 hrs 15 mins       █████░░░░░░░░░░░░░░░░░░░░   20.61 % 
+Python                   2 hrs 3 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.03 % 
+Other                    56 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.91 % 
+HTML                     36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.88 % 
 
 🔥 Editors: 
-Claude Code              17 hrs 24 mins      █████████████████████████   98.49 % 
-VS Code                  16 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.51 % 
+Claude Code              15 hrs 39 mins      █████████████████████████   98.88 % 
+VS Code                  10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.12 % 
 
 🐱‍💻 Projects: 
-api.propelyourbusiness.co12 hrs 27 mins      ██████████████████░░░░░░░   70.49 % 
-khs-backend              3 hrs 55 mins       ██████░░░░░░░░░░░░░░░░░░░   22.21 % 
-www                      23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.19 % 
-app.propelyourbusiness.co22 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.15 % 
-performance-api.petracoac14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.39 % 
+api.propelyourbusiness.co10 hrs 6 mins       ████████████████░░░░░░░░░   64.16 % 
+khs-backend              4 hrs 12 mins       ███████░░░░░░░░░░░░░░░░░░   26.74 % 
+app.propelyourbusiness.co36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.91 % 
+www                      19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.11 % 
+infra-propelyourbusiness 14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.56 % 
 
 💻 Operating System: 
-Mac                      17 hrs 40 mins      █████████████████████████   100.00 % 
+Mac                      15 hrs 45 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 17 hrs 31 mins (99.19%)
+⏱ AI Coding Time: 15 hrs 48 mins (99.64%)
 
-✍️ 9,623 lines written by AI, 2 lines written by hand (99.98% AI-written)
+✍️ 7,734 lines written by AI, 14 lines written by hand (99.82% AI-written)
 
-🔤 9,481,444 Input Tokens, 2,008,689 Output Tokens
+🔤 9,551,864 Input Tokens, 1,628,348 Output Tokens
 
-💵 $252.27 Estimated AI Cost This Week
+💵 $204.51 Estimated AI Cost This Week
 
-🧠 24 AI Sessions, 203 AI Prompts
+🧠 23 AI Sessions, 206 AI Prompts
 
-Opus                     9,736 lines         █████████████████████████   100.00 % 
+Opus                     7,930 lines         █████████████████████████   100.00 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.98% of written lines came from AI
-📚 Verbose Prompter — average 1,860 characters per prompt
-🔁 Iterative Prompter — average 8 prompts per session
-🚀 High AI Trust — 0.02% of changed lines were hand-edited
+🤖 AI-Driven — 99.82% of written lines came from AI
+📚 Verbose Prompter — average 1,720 characters per prompt
+🔁 Iterative Prompter — average 9 prompts per session
+🚀 High AI Trust — 0.18% of changed lines were hand-edited
 ```
 
 **I Mostly Code in PHP** 
