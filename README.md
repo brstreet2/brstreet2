@@ -1,7 +1,7 @@
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C233%20hrs%2023%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C235%20hrs%2036%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-801%20hrs%2014%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-803%20hrs%2036%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -21,18 +21,18 @@
 
 ```text
 🌞 Morning                749 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.62 % 
-🌆 Daytime                2781 commits        █████████░░░░░░░░░░░░░░░░   35.73 % 
-🌃 Evening                4086 commits        █████████████░░░░░░░░░░░░   52.50 % 
-🌙 Night                  167 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   02.15 % 
+🌆 Daytime                2781 commits        █████████░░░░░░░░░░░░░░░░   35.74 % 
+🌃 Evening                4086 commits        █████████████░░░░░░░░░░░░   52.51 % 
+🌙 Night                  166 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   02.13 % 
 ```
 📅 **I'm Most Productive on Saturday** 
 
 ```text
 Monday                   137 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.76 % 
-Tuesday                  1114 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.31 % 
+Tuesday                  1114 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.32 % 
 Wednesday                443 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.69 % 
 Thursday                 1586 commits        █████░░░░░░░░░░░░░░░░░░░░   20.38 % 
-Friday                   1578 commits        █████░░░░░░░░░░░░░░░░░░░░   20.27 % 
+Friday                   1577 commits        █████░░░░░░░░░░░░░░░░░░░░   20.26 % 
 Saturday                 1687 commits        █████░░░░░░░░░░░░░░░░░░░░   21.68 % 
 Sunday                   1238 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.91 % 
 ```
@@ -44,46 +44,46 @@ Sunday                   1238 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Markdown                 5 hrs 41 mins       ████████░░░░░░░░░░░░░░░░░   30.55 % 
-PHP                      4 hrs 9 mins        ██████░░░░░░░░░░░░░░░░░░░   22.32 % 
-Other                    3 hrs 7 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.81 % 
-Bash                     1 hr 46 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.49 % 
-Text                     56 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.01 % 
+Markdown                 6 hrs 13 mins       █████████░░░░░░░░░░░░░░░░   37.79 % 
+PHP                      4 hrs 20 mins       ███████░░░░░░░░░░░░░░░░░░   26.34 % 
+Other                    2 hrs 30 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.24 % 
+Text                     49 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.02 % 
+HTML                     41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.17 % 
 
 🔥 Editors: 
-Claude Code              18 hrs 36 mins      █████████████████████████   99.83 % 
-VS Code                  1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.17 % 
+Claude Code              16 hrs 28 mins      █████████████████████████   99.97 % 
+VS Code                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
 
 🐱‍💻 Projects: 
-api.propelyourbusiness.co6 hrs 29 mins       █████████░░░░░░░░░░░░░░░░   34.84 % 
-khs-backend              6 hrs 1 min         ████████░░░░░░░░░░░░░░░░░   32.28 % 
-kentremovalsstorage.com.a2 hrs 25 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.99 % 
-infra-propelyourbusiness 1 hr 46 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.55 % 
-app.propelyourbusiness.co46 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.12 % 
+khs-backend              6 hrs 12 mins       █████████░░░░░░░░░░░░░░░░   37.63 % 
+api.propelyourbusiness.co5 hrs 29 mins       ████████░░░░░░░░░░░░░░░░░   33.34 % 
+kentremovalsstorage.com.a2 hrs 25 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.69 % 
+app.propelyourbusiness.co37 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.80 % 
+infra-propelyourbusiness 35 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.63 % 
 
 💻 Operating System: 
-Mac                      18 hrs 38 mins      █████████████████████████   100.00 % 
+Mac                      16 hrs 29 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 18 hrs 37 mins (99.86%)
+⏱ AI Coding Time: 16 hrs 29 mins (100.0%)
 
-✍️ 4,886 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 3,256 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 9,711,779 Input Tokens, 1,835,604 Output Tokens
+🔤 8,278,245 Input Tokens, 1,330,709 Output Tokens
 
-💵 $191.32 Estimated AI Cost This Week
+💵 $156.29 Estimated AI Cost This Week
 
-🧠 32 AI Sessions, 226 AI Prompts
+🧠 28 AI Sessions, 209 AI Prompts
 
-Opus                     5,667 lines         █████████████████████████   100.00 % 
+Opus                     3,591 lines         █████████████████████████   100.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📄 Detailed Prompter — average 1,379 characters per prompt
+📄 Detailed Prompter — average 1,359 characters per prompt
 🔁 Iterative Prompter — average 7 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
