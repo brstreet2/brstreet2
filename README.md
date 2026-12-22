@@ -44,46 +44,46 @@ Sunday                   1238 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Markdown                 6 hrs 13 mins       █████████░░░░░░░░░░░░░░░░   37.79 % 
-PHP                      4 hrs 20 mins       ███████░░░░░░░░░░░░░░░░░░   26.34 % 
-Other                    2 hrs 30 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.24 % 
-Text                     49 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.02 % 
-HTML                     41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.17 % 
+Markdown                 4 hrs 56 mins       ██████████░░░░░░░░░░░░░░░   40.89 % 
+PHP                      2 hrs 19 mins       █████░░░░░░░░░░░░░░░░░░░░   19.20 % 
+Other                    2 hrs 18 mins       █████░░░░░░░░░░░░░░░░░░░░   19.06 % 
+Text                     49 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.85 % 
+YAML                     20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.83 % 
 
 🔥 Editors: 
-Claude Code              16 hrs 28 mins      █████████████████████████   99.97 % 
+Claude Code              12 hrs 5 mins       █████████████████████████   99.97 % 
 VS Code                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
 
 🐱‍💻 Projects: 
-khs-backend              6 hrs 12 mins       █████████░░░░░░░░░░░░░░░░   37.63 % 
-api.propelyourbusiness.co5 hrs 29 mins       ████████░░░░░░░░░░░░░░░░░   33.34 % 
-kentremovalsstorage.com.a2 hrs 25 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.69 % 
-app.propelyourbusiness.co37 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.80 % 
-infra-propelyourbusiness 35 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.63 % 
+khs-backend              4 hrs 49 mins       ██████████░░░░░░░░░░░░░░░   39.91 % 
+api.propelyourbusiness.co3 hrs 24 mins       ███████░░░░░░░░░░░░░░░░░░   28.16 % 
+kentremovalsstorage.com.a2 hrs 25 mins       █████░░░░░░░░░░░░░░░░░░░░   20.03 % 
+infra-propelyourbusiness 35 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.96 % 
+azka                     20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.86 % 
 
 💻 Operating System: 
-Mac                      16 hrs 29 mins      █████████████████████████   100.00 % 
+Mac                      12 hrs 5 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 16 hrs 29 mins (100.0%)
+⏱ AI Coding Time: 12 hrs 5 mins (100.0%)
 
-✍️ 3,256 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 1,958 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 8,278,245 Input Tokens, 1,330,709 Output Tokens
+🔤 6,484,611 Input Tokens, 948,456 Output Tokens
 
-💵 $156.29 Estimated AI Cost This Week
+💵 $118.37 Estimated AI Cost This Week
 
-🧠 28 AI Sessions, 209 AI Prompts
+🧠 23 AI Sessions, 159 AI Prompts
 
-Opus                     3,591 lines         █████████████████████████   100.00 % 
+Opus                     2,071 lines         █████████████████████████   100.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📄 Detailed Prompter — average 1,359 characters per prompt
+📚 Verbose Prompter — average 1,634 characters per prompt
 🔁 Iterative Prompter — average 7 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
