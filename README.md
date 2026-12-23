@@ -1,7 +1,7 @@
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C238%20hrs%2025%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C240%20hrs%2052%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-806%20hrs%2025%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-808%20hrs%2047%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -44,48 +44,48 @@ Sunday                   1238 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Markdown                 4 hrs 6 mins        █████████░░░░░░░░░░░░░░░░   36.16 % 
-PHP                      2 hrs 46 mins       ██████░░░░░░░░░░░░░░░░░░░   24.39 % 
-Other                    2 hrs 20 mins       █████░░░░░░░░░░░░░░░░░░░░   20.68 % 
-Bash                     58 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.65 % 
-YAML                     20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.01 % 
+Markdown                 3 hrs 9 mins        ██████████░░░░░░░░░░░░░░░   41.22 % 
+PHP                      2 hrs 28 mins       ████████░░░░░░░░░░░░░░░░░   32.22 % 
+Bash                     46 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.15 % 
+YAML                     20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.45 % 
+JSON                     16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.56 % 
 
 🔥 Editors: 
-Claude Code              11 hrs 10 mins      █████████████████████████   98.40 % 
-VS Code                  10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.60 % 
+Claude Code              7 hrs 29 mins       ████████████████████████░   97.68 % 
+VS Code                  10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.32 % 
 
 🐱‍💻 Projects: 
-api.propelyourbusiness.co4 hrs 45 mins       ██████████░░░░░░░░░░░░░░░   41.83 % 
-khs-backend              2 hrs 33 mins       ██████░░░░░░░░░░░░░░░░░░░   22.54 % 
-kentremovalsstorage.com.a1 hr 39 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.58 % 
-westernracepix.com-2026  53 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.88 % 
-infra-propelyourbusiness 36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.40 % 
+api.propelyourbusiness.co3 hrs 37 mins       ████████████░░░░░░░░░░░░░   47.24 % 
+kentremovalsstorage.com.a1 hr 39 mins        █████░░░░░░░░░░░░░░░░░░░░   21.57 % 
+khs-backend              53 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.69 % 
+westernracepix.com-2026  53 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.65 % 
+infra-propelyourbusiness 17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.72 % 
 
 💻 Operating System: 
-Mac                      11 hrs 21 mins      █████████████████████████   100.00 % 
+Mac                      7 hrs 40 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 11 hrs 12 mins (98.74%)
+⏱ AI Coding Time: 7 hrs 32 mins (98.18%)
 
-✍️ 4,483 lines written by AI, 4 lines written by hand (99.91% AI-written)
+✍️ 4,068 lines written by AI, 4 lines written by hand (99.9% AI-written)
 
-🔤 7,415,128 Input Tokens, 1,274,519 Output Tokens
+🔤 5,837,868 Input Tokens, 998,120 Output Tokens
 
-💵 $171.87 Estimated AI Cost This Week
+💵 $140.63 Estimated AI Cost This Week
 
-🧠 21 AI Sessions, 152 AI Prompts
+🧠 12 AI Sessions, 94 AI Prompts
 
-Opus                     5,079 lines         █████████████████████████   100.00 % 
+Opus                     4,626 lines         █████████████████████████   100.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.91% of written lines came from AI
-📚 Verbose Prompter — average 1,598 characters per prompt
-🔁 Iterative Prompter — average 7 prompts per session
-🚀 High AI Trust — 0.12% of changed lines were hand-edited
+🤖 AI-Driven — 99.9% of written lines came from AI
+📚 Verbose Prompter — average 2,112 characters per prompt
+🔁 Iterative Prompter — average 8 prompts per session
+🚀 High AI Trust — 0.13% of changed lines were hand-edited
 ```
 
 **I Mostly Code in PHP** 
