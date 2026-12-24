@@ -21,9 +21,9 @@
 
 ```text
 🌞 Morning                749 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.62 % 
-🌆 Daytime                2781 commits        █████████░░░░░░░░░░░░░░░░   35.73 % 
+🌆 Daytime                2781 commits        █████████░░░░░░░░░░░░░░░░   35.72 % 
 🌃 Evening                4086 commits        █████████████░░░░░░░░░░░░   52.49 % 
-🌙 Night                  168 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   02.16 % 
+🌙 Night                  169 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   02.17 % 
 ```
 📅 **I'm Most Productive on Saturday** 
 
@@ -31,8 +31,8 @@
 Monday                   137 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.76 % 
 Tuesday                  1114 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.31 % 
 Wednesday                443 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.69 % 
-Thursday                 1586 commits        █████░░░░░░░░░░░░░░░░░░░░   20.38 % 
-Friday                   1579 commits        █████░░░░░░░░░░░░░░░░░░░░   20.29 % 
+Thursday                 1586 commits        █████░░░░░░░░░░░░░░░░░░░░   20.37 % 
+Friday                   1580 commits        █████░░░░░░░░░░░░░░░░░░░░   20.30 % 
 Saturday                 1687 commits        █████░░░░░░░░░░░░░░░░░░░░   21.67 % 
 Sunday                   1238 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.90 % 
 ```
@@ -44,48 +44,47 @@ Sunday                   1238 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Markdown                 3 hrs 9 mins        ██████████░░░░░░░░░░░░░░░   41.22 % 
-PHP                      2 hrs 28 mins       ████████░░░░░░░░░░░░░░░░░   32.22 % 
-Bash                     46 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.15 % 
-YAML                     20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.45 % 
-JSON                     16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.56 % 
+PHP                      2 hrs 26 mins       ██████████░░░░░░░░░░░░░░░   39.32 % 
+Markdown                 1 hr 58 mins        ████████░░░░░░░░░░░░░░░░░   31.66 % 
+Bash                     44 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.82 % 
+TypeScript               20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.57 % 
+JSON                     16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.39 % 
 
 🔥 Editors: 
-Claude Code              7 hrs 29 mins       ████████████████████████░   97.68 % 
-VS Code                  10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.32 % 
+Claude Code              6 hrs 2 mins        ████████████████████████░   97.14 % 
+VS Code                  10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.86 % 
 
 🐱‍💻 Projects: 
-api.propelyourbusiness.co3 hrs 37 mins       ████████████░░░░░░░░░░░░░   47.24 % 
-kentremovalsstorage.com.a1 hr 39 mins        █████░░░░░░░░░░░░░░░░░░░░   21.57 % 
-khs-backend              53 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.69 % 
-westernracepix.com-2026  53 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.65 % 
-infra-propelyourbusiness 17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.72 % 
+api.propelyourbusiness.co3 hrs 36 mins       ███████████████░░░░░░░░░░   58.05 % 
+khs-backend              1 hr 6 mins         ████░░░░░░░░░░░░░░░░░░░░░   17.68 % 
+westernracepix.com-2026  53 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.38 % 
+infra-propelyourbusiness 17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.58 % 
+app.propelyourbusiness.co14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.93 % 
 
 💻 Operating System: 
-Mac                      7 hrs 40 mins       █████████████████████████   100.00 % 
+Mac                      6 hrs 13 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 7 hrs 32 mins (98.18%)
+⏱ AI Coding Time: 6 hrs 4 mins (97.7%)
 
-✍️ 4,068 lines written by AI, 4 lines written by hand (99.9% AI-written)
+✍️ 4,488 lines written by AI, 4 lines written by hand (99.91% AI-written)
 
-🔤 5,837,868 Input Tokens, 998,120 Output Tokens
+🔤 4,116,980 Input Tokens, 880,161 Output Tokens
 
-💵 $140.63 Estimated AI Cost This Week
+💵 $128.26 Estimated AI Cost This Week
 
-🧠 12 AI Sessions, 94 AI Prompts
+🧠 8 AI Sessions, 72 AI Prompts
 
-Opus                     4,626 lines         █████████████████████████   100.00 % 
-Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Opus                     5,083 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.9% of written lines came from AI
-📚 Verbose Prompter — average 2,112 characters per prompt
-🔁 Iterative Prompter — average 8 prompts per session
-🚀 High AI Trust — 0.13% of changed lines were hand-edited
+🤖 AI-Driven — 99.91% of written lines came from AI
+📚 Verbose Prompter — average 1,518 characters per prompt
+🔁 Iterative Prompter — average 9 prompts per session
+🚀 High AI Trust — 0.12% of changed lines were hand-edited
 ```
 
 **I Mostly Code in PHP** 
