@@ -1,7 +1,7 @@
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C240%20hrs%2052%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C242%20hrs%2040%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-808%20hrs%2047%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-810%20hrs%2034%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -44,47 +44,46 @@ Sunday                   1238 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Text                     1 hr 9 mins         ███████░░░░░░░░░░░░░░░░░░   26.91 % 
-Markdown                 40 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.70 % 
-PHP                      40 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.58 % 
-Bash                     38 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.99 % 
-JavaScript               18 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.06 % 
+Text                     3 hrs 33 mins       ███████████░░░░░░░░░░░░░░   44.41 % 
+Markdown                 1 hr 20 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.81 % 
+JavaScript               1 hr 5 mins         ███░░░░░░░░░░░░░░░░░░░░░░   13.63 % 
+PHP                      1 hr                ███░░░░░░░░░░░░░░░░░░░░░░   12.59 % 
+Blade Template           39 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.13 % 
 
 🔥 Editors: 
-Claude Code              4 hrs 6 mins        ████████████████████████░   95.85 % 
-VS Code                  10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.15 % 
+Claude Code              8 hrs               █████████████████████████   99.95 % 
+VS Code                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
 
 🐱‍💻 Projects: 
-westernracepix.com-2026  2 hrs 40 mins       ████████████████░░░░░░░░░   62.54 % 
-api.propelyourbusiness.co1 hr 20 mins        ████████░░░░░░░░░░░░░░░░░   31.41 % 
-app.propelyourbusiness.co14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.71 % 
-infra-propelyourbusiness 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.33 % 
+westernracepix.com-2026  6 hrs 58 mins       ██████████████████████░░░   86.99 % 
+khs-backend              51 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.66 % 
+khs-presentation         11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.35 % 
 
 💻 Operating System: 
-Mac                      4 hrs 17 mins       █████████████████████████   100.00 % 
+Mac                      8 hrs               █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 4 hrs 8 mins (96.66%)
+⏱ AI Coding Time: 8 hrs (100.0%)
 
-✍️ 2,853 lines written by AI, 4 lines written by hand (99.86% AI-written)
+✍️ 2,568 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 4,488,290 Input Tokens, 980,063 Output Tokens
+🔤 12,614,663 Input Tokens, 1,978,680 Output Tokens
 
-💵 $96.77 Estimated AI Cost This Week
+💵 $117.50 Estimated AI Cost This Week
 
-🧠 5 AI Sessions, 34 AI Prompts
+🧠 8 AI Sessions, 27 AI Prompts
 
-Opus                     3,380 lines         █████████████████████████   100.00 % 
+Opus                     2,744 lines         █████████████████████████   100.00 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.86% of written lines came from AI
-📚 Verbose Prompter — average 3,130 characters per prompt
-🔁 Iterative Prompter — average 7 prompts per session
-🚀 High AI Trust — 0.18% of changed lines were hand-edited
+🤖 AI-Driven — 100.0% of written lines came from AI
+📚 Verbose Prompter — average 7,235 characters per prompt
+🔁 Iterative Prompter — average 3 prompts per session
+🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in PHP** 
