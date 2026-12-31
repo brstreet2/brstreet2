@@ -44,44 +44,45 @@ Sunday                   1238 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Text                     2 hrs 44 mins       █████████████░░░░░░░░░░░░   51.78 % 
-Markdown                 57 mins             █████░░░░░░░░░░░░░░░░░░░░   18.21 % 
-Blade Template           38 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.13 % 
-JavaScript               28 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.99 % 
-PHP                      16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.09 % 
+Text                     3 hrs 35 mins       ██████████░░░░░░░░░░░░░░░   41.14 % 
+Markdown                 2 hrs 22 mins       ███████░░░░░░░░░░░░░░░░░░   27.25 % 
+PHP                      1 hr 6 mins         ███░░░░░░░░░░░░░░░░░░░░░░   12.68 % 
+Blade Template           53 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.14 % 
+JavaScript               31 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.96 % 
 
 🔥 Editors: 
-Claude Code              5 hrs 17 mins       █████████████████████████   99.93 % 
-VS Code                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 % 
+Claude Code              8 hrs 43 mins       █████████████████████████   99.96 % 
+VS Code                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
 
 🐱‍💻 Projects: 
-westernracepix.com-2026  5 hrs 14 mins       █████████████████████████   98.77 % 
-khs-presentation         3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.23 % 
+westernracepix.com-2026  8 hrs 39 mins       █████████████████████████   99.25 % 
+khs-presentation         3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.75 % 
 
 💻 Operating System: 
-Mac                      5 hrs 18 mins       █████████████████████████   100.00 % 
+Mac                      8 hrs 43 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 5 hrs 18 mins (100.0%)
+⏱ AI Coding Time: 8 hrs 43 mins (100.0%)
 
-✍️ 2,077 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 5,670 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 8,595,176 Input Tokens, 1,353,514 Output Tokens
+🔤 13,041,354 Input Tokens, 2,225,706 Output Tokens
 
-💵 $76.60 Estimated AI Cost This Week
+💵 $128.42 Estimated AI Cost This Week
 
-🧠 4 AI Sessions, 16 AI Prompts
+🧠 5 AI Sessions, 41 AI Prompts
 
-Opus                     2,084 lines         █████████████████████████   100.00 % 
+Opus                     5,750 lines         █████████████████████████   100.00 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 9,916 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
+📚 Verbose Prompter — average 14,081 characters per prompt
+🔁 Iterative Prompter — average 8 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
